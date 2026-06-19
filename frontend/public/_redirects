@@ -1,0 +1,2 @@
+# SPA fallback — Vercel also reads this file. Belt-and-suspenders with vercel.json rewrites.
+/*    /index.html   200
